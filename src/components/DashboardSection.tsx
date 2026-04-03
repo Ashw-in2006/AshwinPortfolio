@@ -24,7 +24,7 @@ const stats = [
   { icon: GitCommit, label: "Total Commits", value: "150+" },
   { icon: Code2, label: "Repositories", value: "7+" },
   { icon: Server, label: "Deployments", value: "3 Live" },
-  { icon: Activity, label: "Certifications", value: "11+" },
+  { icon: Activity, label: "Certifications", value: "20+" },
 ];
 
 const DashboardSection = () => (

@@ -61,18 +61,30 @@ Total: 7 projects | 3 live deployments`,
 Stack: React, JavaScript, HTML/CSS
 Total: 3 internships`,
 
-  "list certs": `Certifications: 11
+  "list certs": `Certifications: 20
 ├── Tata GenAI Data Analytics (Forage)
 ├── Cybersecurity Analyst Simulation (Forage)
 ├── AWS Cloud Practitioner Essentials ⏳
 ├── NPTEL Cloud Computing (IIT Kharagpur) ⏳
 ├── HP Data Science & Analytics
+├── HP AI for Beginners
 ├── Infosys Springboard – Java
+├── Infosys Springboard – Python
+├── Infosys Springboard – Big Data
+├── Infosys Springboard – Introduction to Business Intelligence
+├── Infosys Springboard – Multidimensional Data Modeling
+├── Infosys Springboard – Introduction to Entity Relationship ER Modeling
+├── Infosys Springboard – Agile Scrum in Practice
+├── Infosys Springboard – Software Engineering and Agile software development
+├── Infosys Springboard – Excel
+├── Infosys Springboard – Data Science
+├── Infosys Springboard – Cloud Technologies
 ├── Unstop Certificate
 ├── Unstop Leadership Certificate
 └── Unstop Event Certificate
 
-✅ Completed: 11 | ⏳ In Progress: 0`,
+
+✅ Completed: 20 | ⏳ In Progress: 0`,
 
   "show skills": `Skills Matrix:
 ┌──────────────┬────────────────────────────┐

@@ -80,6 +80,67 @@ const certs: Cert[] = [
     certUrl: "https://infyspringboard.onwingspan.com/web/en/app/toc/lex_auth_013204562301591552112_shared/overview"
   },
 
+  {
+    title: "Infosys Springboard – Introduction to Business Intelligence",
+    issuer: "Infosys",
+    skills: ["Core Analysis", "Marketting", "Business"],
+    certUrl: "https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_10881547671768720000_shared/f3e968d2-6dc5-4c7a-b44f-40e77b74a206.pdf"
+  },
+
+  {
+    title: "Infosys Springboard – Multidimensional Data Modeling",
+    issuer: "Infosys",
+    skills: ["OLTP", "OLAP", "MDDM"],
+    certUrl: "https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_30771123829859942000_shared/63baf245-e896-4389-abe4-477fa35b3cb2.pdf"
+  },
+
+  {
+    title: "Infosys Springboard – Introduction to Entity Relationship ER Modeling",
+    issuer: "Infosys",
+    skills: ["ER - Analysis", "Flowgorithm", "ER-Model"],
+    certUrl: "https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_14761064290942548000_shared/c0214e1e-c4ed-4763-b574-be4a3cc84d07.pdf"
+  },
+
+  {
+    title: "Infosys Springboard – Agile Scrum in Practice",
+    issuer: "Infosys",
+    skills: [" Scrum process", "InfyAgile process", "Scrum basics"],
+    certUrl: "https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_5501638797018560000_shared/93b39071-c8ae-4441-8722-313d33c5fc25.pdf"
+  },
+  {
+    title: "Infosys Springboard – Software Engineering and Agile software development",
+    issuer: "Infosys",
+    skills: ["Scrum", "Agile", "SDLC"],
+    certUrl: "https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_auth_013382690411003904735_shared/6c7af635-0b43-4ed9-bb95-3000c67d75fe.pdf"
+  },
+  {
+    title: "Infosys Springboard – Excel",
+    issuer: "Infosys",
+    skills: [ "dashboard", "advanced functions"],
+    certUrl: "https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_auth_0141658536638955523/4c7ab18e-e3be-400b-bfd5-2f7a79cc604c.pdf"
+  },
+  {
+    title: "Infosys Springboard – Data Science",
+    issuer: "Infosys",
+    skills: [ "visualization", "deep learning", "model evaluation"],
+    certUrl: "https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_auth_0141687577445335044/05924275-4ef9-417e-9295-d94af6c182d5.pdf"
+  },
+  {
+    title: "Infosys Springboard – Cloud Technologies",
+    issuer: "Infosys",
+    skills: [ "Google Cloud", "containers", "VM setup on AWS"],
+    certUrl: "https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_auth_01416934482619596839/3f681dfc-76c8-4ce2-8cc0-65618908a326.pdf"
+  },
+  {
+    title: "Infosys Springboard – Big Data",
+    issuer: "Infosys",
+    skills: [ "Apache Kafka", " Frameworks", "Storm"],
+    certUrl: "https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_auth_01415596506118553696/010d30f7-b1b5-4809-803e-716c33ca8f9a.pdf"
+  },
+  
+  
+
+
 ];
 
 const CertificationsSection = () => (
