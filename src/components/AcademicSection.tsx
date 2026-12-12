@@ -2,30 +2,38 @@ import { motion } from "framer-motion";
 import { GraduationCap, BookOpen, Code2, Cloud, Brain, Cpu, Database, GitBranch, Layers, Palette, Rocket, Terminal, Smartphone, Globe, Lock, Zap } from "lucide-react";
 
 const techStack = [
-  { category: "Languages", items: [
-    { name: "C", icon: Terminal, desc: "Systems Programming" },
-    { name: "Java", icon: Code2, desc: "Enterprise Solutions" },
-    { name: "Python", icon: Brain, desc: "AI/ML & Automation" },
-    { name: "JavaScript", icon: Globe, desc: "Full Stack" },
-  ]},
-  { category: "Frameworks & Tools", items: [
-    { name: "React", icon: Layers, desc: "Frontend Architecture" },
-    { name: "Flutter", icon: Smartphone, desc: "Cross-Platform Mobile" },
-    { name: "Node.js", icon: Cpu, desc: "Backend Services" },
-    { name: "Next.js", icon: Rocket, desc: "Full Stack" },
-  ]},
-  { category: "DevOps & Cloud", items: [
-    { name: "Git & GitHub", icon: GitBranch, desc: "Version Control" },
-    { name: "Docker", icon: Database, desc: "Containerization" },
-    { name: "Kubernetes", icon: Cloud, desc: "Orchestration" },
-    { name: "AWS", icon: Cloud, desc: "Cloud Infrastructure" },
-  ]},
-  { category: "Specialized", items: [
-    { name: "Prompt Engineering", icon: Brain, desc: "AI Integration" },
-    { name: "System Architecture", icon: Layers, desc: "Design" },
-    { name: "Responsive Design", icon: Palette, desc: "Web Design" },
-    { name: "Performance", icon: Zap, desc: "Optimization" },
-  ]},
+  {
+    category: "Languages", items: [
+      { name: "C", icon: Terminal, desc: "Systems Programming" },
+      { name: "Java", icon: Code2, desc: "Enterprise Solutions" },
+      { name: "Python", icon: Brain, desc: "AI/ML & Automation" },
+      { name: "JavaScript", icon: Globe, desc: "Full Stack" },
+    ]
+  },
+  {
+    category: "Frameworks & Tools", items: [
+      { name: "React", icon: Layers, desc: "Frontend Architecture" },
+      { name: "Flutter", icon: Smartphone, desc: "Cross-Platform Mobile" },
+      { name: "Node.js", icon: Cpu, desc: "Backend Services" },
+      { name: "Next.js", icon: Rocket, desc: "Full Stack" },
+    ]
+  },
+  {
+    category: "DevOps & Cloud", items: [
+      { name: "Git & GitHub", icon: GitBranch, desc: "Version Control" },
+      { name: "Docker", icon: Database, desc: "Containerization" },
+      { name: "Kubernetes", icon: Cloud, desc: "Orchestration" },
+      { name: "AWS", icon: Cloud, desc: "Cloud Infrastructure" },
+    ]
+  },
+  {
+    category: "Specialized", items: [
+      { name: "Prompt Engineering", icon: Brain, desc: "AI Integration" },
+      { name: "System Architecture", icon: Layers, desc: "Design" },
+      { name: "Responsive Design", icon: Palette, desc: "Web Design" },
+      { name: "Performance", icon: Zap, desc: "Optimization" },
+    ]
+  },
 ];
 
 const education = [
@@ -86,7 +94,7 @@ const AcademicSection = () => (
               <Rocket className="w-4 h-4 text-primary" /> Passion & Purpose
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed mb-3">
-              I'm a pre-final year Computer Science Engineering student at Jai Shriram Engineering College, where I'm not just learning code—I'm architecting the future. My passion lies at the intersection of cloud infrastructure and artificial intelligence, building systems that don't just work, but <span className="text-primary font-medium">think</span>.
+              I'm a Final year Computer Science Engineering student at Jai Shriram Engineering College, where I'm not just learning code—I'm architecting the future. My passion lies at the intersection of cloud infrastructure and artificial intelligence, building systems that don't just work, but <span className="text-primary font-medium">think</span>.
             </p>
             <p className="text-muted-foreground/80 text-sm leading-relaxed italic font-mono">
               "I believe infrastructure is poetry in motion, and AI is the pen that writes it."
