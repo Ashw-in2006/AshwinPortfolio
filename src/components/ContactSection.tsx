@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Mail, Phone, Github, Linkedin, Instagram, Youtube, Twitter, FileText, Download, ExternalLink, Shield, Cloud, Bot, GitBranch, Code, Award, Users, Mic, Trophy } from "lucide-react";
+import { Mail, Phone, Github, Linkedin, Instagram, Youtube, Twitter, FileText, Download, ExternalLink, Shield, GitBranch, Code } from "lucide-react";
 import { useState, useRef, useEffect } from "react";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 
@@ -25,13 +25,6 @@ const metrics = [
   { label: "Commits", value: "150+", color: "text-neon-green" },
   { label: "Languages", value: "JS · Py · Java", color: "text-neon-blue" },
   { label: "Live Deploys", value: "3", color: "text-neon-purple" },
-];
-
-const leadership = [
-  { icon: Users, title: "Vice President", desc: "Unstop Igniters Club — Led 10+ technical events" },
-  { icon: Award, title: "Campus Ambassador", desc: "BECON 26 — EDC IIT" },
-  { icon: Mic, title: "Workshops", desc: "Prompt Engineering · Resume Building" },
-  { icon: Trophy, title: "Recognitions", desc: "Young Turks · Google Developer Groups" },
 ];
 
 const statusItems = [
@@ -240,21 +233,6 @@ const ContactSection = () => (
               </div>
             </div>
           </div>
-        </div>
-
-        {/* ── LEADERSHIP CARDS ── */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto mt-6">
-          {leadership.map((l) => (
-            <motion.div
-              key={l.title}
-              whileHover={{ y: -4 }}
-              className="glass rounded-xl p-5 transition-all duration-300 hover:neon-glow-cyan hover:border-primary/40 group"
-            >
-              <l.icon className="w-5 h-5 text-primary mb-3 group-hover:animate-pulse-glow" />
-              <h4 className="font-display font-semibold text-sm text-foreground mb-1">{l.title}</h4>
-              <p className="text-muted-foreground text-xs leading-relaxed">{l.desc}</p>
-            </motion.div>
-          ))}
         </div>
       </motion.div>
     </div>

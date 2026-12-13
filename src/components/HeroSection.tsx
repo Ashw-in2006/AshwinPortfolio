@@ -52,7 +52,7 @@ const HeroSection = () => {
           </h1>
 
           <p className="font-display text-lg md:text-xl text-muted-foreground mb-2">
-            DevOps Engineer • Cloud Explorer • AI Builder • CSE Pre-Final Year
+            DevOps Engineer • Cloud Explorer • AI Builder • CSE Final Year
           </p>
           <p className="text-sm text-muted-foreground/70 font-mono mb-10 max-w-lg">
             Interact with my AI to explore my infrastructure

@@ -36,7 +36,40 @@ const techStack = [
   },
 ];
 
-const education = [
+// Full class names so Tailwind always generates them
+const colorStyles = {
+  primary: {
+    bar: "bg-primary",
+    iconWrap: "bg-primary/10 border-primary/30",
+    icon: "text-primary",
+  },
+  "neon-purple": {
+    bar: "bg-neon-purple",
+    iconWrap: "bg-neon-purple/10 border-neon-purple/30",
+    icon: "text-neon-purple",
+  },
+  "neon-green": {
+    bar: "bg-neon-green",
+    iconWrap: "bg-neon-green/10 border-neon-green/30",
+    icon: "text-neon-green",
+  },
+} as const;
+
+type EduColor = keyof typeof colorStyles;
+
+type Education = {
+  icon: typeof GraduationCap;
+  degree: string;
+  year: string;
+  institution: string;
+  affiliate?: string;
+  score: string;
+  scoreNote?: string;
+  specialization?: string;
+  color: EduColor;
+};
+
+const education: Education[] = [
   {
     icon: GraduationCap,
     degree: "B.E. Computer Science Engineering",
@@ -44,7 +77,7 @@ const education = [
     institution: "Jai Shriram Engineering College (Autonomous)",
     affiliate: "Affiliated to Anna University",
     score: "CGPA: 8.36",
-    scoreNote: "Till 4th Semester",
+    scoreNote: "Till 6th Semester",
     specialization: "Cloud Computing & AI Systems",
     color: "primary",
   },
@@ -62,8 +95,7 @@ const education = [
     degree: "Secondary Education (SSLC)",
     year: "2021",
     institution: "Nyurthi Vidhya Bhavan Matriculation HSS",
-    score: "Percentage: 89%",
-    scoreNote: "Top Performer in Mathematics & Science",
+    score: "Percentage: 70%",
     color: "neon-green",
   },
 ];
@@ -142,40 +174,45 @@ const AcademicSection = () => (
             <GraduationCap className="w-3 h-3" /> EDUCATION TIMELINE
           </h3>
           <div className="max-w-3xl mx-auto space-y-4">
-            {education.map((edu, i) => (
-              <motion.div
-                key={edu.degree}
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.15 }}
-                className="glass rounded-xl p-5 sm:p-6 relative overflow-hidden group hover:border-primary/30 transition-colors"
-              >
-                <div className={`absolute left-0 top-0 bottom-0 w-1 bg-${edu.color}`} />
-                <div className="flex items-start gap-4">
-                  <div className={`w-10 h-10 rounded-full bg-${edu.color}/10 border border-${edu.color}/30 flex items-center justify-center shrink-0`}>
-                    <edu.icon className={`w-5 h-5 text-${edu.color}`} />
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <div className="flex items-start justify-between gap-2 flex-wrap">
-                      <h4 className="font-display font-semibold text-foreground">{edu.degree}</h4>
-                      <span className="font-mono text-xs text-primary/70 shrink-0">{edu.year}</span>
+            {education.map((edu, i) => {
+              const style = colorStyles[edu.color];
+              return (
+                <motion.div
+                  key={edu.degree}
+                  initial={{ opacity: 0, x: -20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: i * 0.15 }}
+                  className="glass rounded-xl p-5 sm:p-6 relative overflow-hidden group hover:border-primary/30 transition-colors"
+                >
+                  <div className={`absolute left-0 top-0 bottom-0 w-1 ${style.bar}`} />
+                  <div className="flex items-start gap-4">
+                    <div className={`w-10 h-10 rounded-full border flex items-center justify-center shrink-0 ${style.iconWrap}`}>
+                      <edu.icon className={`w-5 h-5 ${style.icon}`} />
                     </div>
-                    <p className="text-sm text-muted-foreground mt-1">{edu.institution}</p>
-                    {edu.affiliate && <p className="text-xs text-muted-foreground/60 italic">{edu.affiliate}</p>}
-                    <div className="flex items-center gap-3 mt-2 flex-wrap">
-                      <span className="font-mono text-sm font-bold text-neon-green">{edu.score}</span>
-                      <span className="text-xs text-muted-foreground">({edu.scoreNote})</span>
+                    <div className="flex-1 min-w-0">
+                      <div className="flex items-start justify-between gap-2 flex-wrap">
+                        <h4 className="font-display font-semibold text-foreground">{edu.degree}</h4>
+                        <span className="font-mono text-xs text-primary/70 shrink-0">{edu.year}</span>
+                      </div>
+                      <p className="text-sm text-muted-foreground mt-1">{edu.institution}</p>
+                      {edu.affiliate && <p className="text-xs text-muted-foreground/60 italic">{edu.affiliate}</p>}
+                      <div className="flex items-center gap-3 mt-2 flex-wrap">
+                        <span className="font-mono text-sm font-bold text-neon-green">{edu.score}</span>
+                        {edu.scoreNote && (
+                          <span className="text-xs text-muted-foreground">({edu.scoreNote})</span>
+                        )}
+                      </div>
+                      {edu.specialization && (
+                        <span className="inline-block mt-2 text-xs font-mono px-2 py-0.5 rounded bg-secondary text-secondary-foreground">
+                          {edu.specialization}
+                        </span>
+                      )}
                     </div>
-                    {edu.specialization && (
-                      <span className="inline-block mt-2 text-xs font-mono px-2 py-0.5 rounded bg-secondary text-secondary-foreground">
-                        {edu.specialization}
-                      </span>
-                    )}
                   </div>
-                </div>
-              </motion.div>
-            ))}
+                </motion.div>
+              );
+            })}
           </div>
         </div>
       </motion.div>

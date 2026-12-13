@@ -86,7 +86,7 @@ const ResumeViewer = () => {
               <div className="mb-5">
                 <h4 className="font-mono text-xs text-primary/70 tracking-widest mb-2">EDUCATION</h4>
                 <p className="text-sm text-foreground font-medium">B.E. Computer Science Engineering</p>
-                <p className="text-xs text-muted-foreground">Jai Shriram Engineering College | CGPA: 8.36 (Till 4th Semester)</p>
+                <p className="text-xs text-muted-foreground">Jai Shriram Engineering College | CGPA: 8.36 (Till 6th Semester)</p>
               </div>
 
               {/* Internships */}

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Users, Award, Mic, Trophy, Star, Gift, Calendar, Target } from "lucide-react";
+import { Users, Award, Mic, Trophy, Star, Gift, Calendar, Target, GraduationCap } from "lucide-react";
 
 const leadership = [
   {
@@ -8,6 +8,13 @@ const leadership = [
     org: "Unstop Igniters Club",
     desc: "Led a team of 25+ members, organized 10+ events, managed campus outreach programs.",
     duration: "2024 – Present",
+  },
+  {
+    icon: GraduationCap,
+    title: "Google Student Ambassador",
+    org: "Google Student Ambassador Program 2026 · #TeamGemini",
+    desc: "Explored new technologies with Gemini, built community, shared knowledge and created impact on campus.",
+    duration: "2026",
   },
   {
     icon: Target,
@@ -52,7 +59,7 @@ const CommunitySection = () => (
 
         <div className="max-w-5xl mx-auto">
           {/* Leadership Positions */}
-          <div className="grid md:grid-cols-2 gap-4 mb-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
             {leadership.map((l, i) => (
               <motion.div
                 key={l.title}

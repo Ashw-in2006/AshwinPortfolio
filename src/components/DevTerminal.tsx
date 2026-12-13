@@ -119,14 +119,14 @@ Total: 3 internships`,
 │     Jai Shriram Engineering College     │
 │     (Autonomous) – Anna University      │
 │     2023 – 2027                         │
-│     CGPA: 8.36 (Till 4th Semester)      │
+│     CGPA: 8.36 (Till 6th Semester)      │
 │     Focus: Cloud Computing & AI         │
 ├─────────────────────────────────────────┤
 │  📚 HSC (2023) — 75%                   │
 │     Nyurthi Vidhya Bhavan MHSS          │
 │     Major: Computer Science             │
 ├─────────────────────────────────────────┤
-│  📖 SSLC (2021) — 89%                  │
+│  📖 SSLC (2021) — 70%                  │
 │     Nyurthi Vidhya Bhavan MHSS          │
 │     Top Performer: Math & Science       │
 └─────────────────────────────────────────┘`,
