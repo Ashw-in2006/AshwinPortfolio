@@ -134,7 +134,7 @@ Total: 3 internships`,
   "show cgpa": `Current CGPA: 8.36 / 10.0
 Institution: Jai Shriram Engineering College
 Program: B.E. Computer Science Engineering
-Semester: 4th (Pre-Final Year)
+Semester: 6th (Final Year)
 Specialization: Cloud Computing & AI Systems
 Status: ████████░░ 83.6%`,
 
@@ -174,10 +174,13 @@ const DevTerminal = () => {
     { type: "output", text: 'Type "help" for available commands.\n' },
   ]);
   const [input, setInput] = useState("");
-  const endRef = useRef<HTMLDivElement>(null);
+  const outputRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
 
+  // Scroll ONLY the terminal's own box (never the whole page)
   useEffect(() => {
-    endRef.current?.scrollIntoView({ behavior: "smooth" });
+    const el = outputRef.current;
+    if (el) el.scrollTop = el.scrollHeight;
   }, [lines]);
 
   const execute = (cmd: string) => {
@@ -229,7 +232,11 @@ const DevTerminal = () => {
               <span className="text-xs font-mono text-muted-foreground ml-2">ashwin@cloud-cmd ~ </span>
             </div>
 
-            <div className="p-4 h-80 overflow-y-auto font-mono text-sm">
+            <div
+              ref={outputRef}
+              className="p-4 h-80 overflow-y-auto font-mono text-sm"
+              onClick={() => inputRef.current?.focus({ preventScroll: true })}
+            >
               {lines.map((line, i) => (
                 <div key={i} className={`whitespace-pre-wrap mb-1 ${line.type === "input" ? "text-neon-green" : "text-foreground/80"}`}>
                   {line.text}
@@ -238,16 +245,15 @@ const DevTerminal = () => {
               <div className="flex items-center gap-1">
                 <span className="text-neon-green">$</span>
                 <input
+                  ref={inputRef}
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   onKeyDown={(e) => e.key === "Enter" && input.trim() && execute(input)}
                   className="flex-1 bg-transparent outline-none text-foreground caret-primary"
-                  autoFocus
                   placeholder="Type a command..."
                 />
                 <span className="animate-terminal-blink text-primary">▌</span>
               </div>
-              <div ref={endRef} />
             </div>
           </div>
 
